@@ -1,6 +1,6 @@
 streamlit==1.69.0
 tensorflow==2.22.1
-numpy
+numpy==1.26.4
 pandas
 scikit-learn==1.10.0
 joblib
